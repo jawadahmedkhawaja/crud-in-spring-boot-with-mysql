@@ -1,0 +1,14 @@
+package com.mark45.firstcrud;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.boot.jdbc.autoconfigure.DataSourceAutoConfiguration;
+
+@SpringBootApplication
+public class FirstCrudApplication {
+
+    public static void main(String[] args) {
+        SpringApplication.run(FirstCrudApplication.class, args);
+    }
+
+}
