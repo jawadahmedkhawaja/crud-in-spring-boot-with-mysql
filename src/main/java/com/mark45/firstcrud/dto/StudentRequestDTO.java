@@ -1,45 +1,15 @@
-package com.mark45.firstcrud.Entity;
+package com.mark45.firstcrud.dto;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+public class StudentRequestDTO {
 
-@Entity
-public class Student {
-
-    // Primary Key
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
-
-    // Other Attributes
+    // Attributes
     private String name;
     private String email;
     private int age;
     private int rollNo;
     private String subject;
-    private boolean deleted;
 
-
-
-    // Getters and Setters
-
-    public boolean isDeleted() {
-        return deleted;
-    }
-
-    public void setDeleted(boolean deleted) {
-        this.deleted = deleted;
-    }
-
-    public Long getId() {
-        return id;
-    }
-
-    public void setId(Long id) {
-        this.id = id;
-    }
+    // GETTERS and SETTERS
 
     public String getName() {
         return name;
@@ -80,6 +50,4 @@ public class Student {
     public void setSubject(String subject) {
         this.subject = subject;
     }
-
-
 }

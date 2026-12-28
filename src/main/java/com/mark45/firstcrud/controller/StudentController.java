@@ -1,7 +1,9 @@
-package com.mark45.firstcrud.Controller;
+package com.mark45.firstcrud.controller;
 
-import com.mark45.firstcrud.Entity.Student;
-import com.mark45.firstcrud.Service.StudentService;
+import com.mark45.firstcrud.entity.Student;
+import com.mark45.firstcrud.service.StudentService;
+import com.mark45.firstcrud.dto.StudentRequestDTO;
+import com.mark45.firstcrud.dto.StudentResponseDTO;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -22,10 +24,10 @@ public class StudentController {
 
     // create student
     @PostMapping("/create")
-    public ResponseEntity<Student> createStudent(@RequestBody Student student){
+    public ResponseEntity<StudentResponseDTO> createStudent(@RequestBody StudentRequestDTO studentRequestDTO){
 
-        Student createdStudent
-                = studentService.createStudent(student);
+        StudentResponseDTO createdStudent
+                = studentService.createStudent(studentRequestDTO);
 
         return ResponseEntity
                 .status(HttpStatus.CREATED)
